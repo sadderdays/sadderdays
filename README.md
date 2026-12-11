@@ -1,4 +1,4 @@
-<p align="center"><img width="400" src="https://64.media.tumblr.com/20c76cdb847ec7b02b85c5e0a6a93223/1a6be552f1add899-2d/s2048x3072/7f632d357ac8c7179e9ab4ddc0cf1a83b12912f4.pnj" />
+<p align="center"><img width="600" src="https://64.media.tumblr.com/20c76cdb847ec7b02b85c5e0a6a93223/1a6be552f1add899-2d/s2048x3072/7f632d357ac8c7179e9ab4ddc0cf1a83b12912f4.pnj" />
 </p>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">[ata](https://wolfcorpse.atabook.org/) [main](https://github.com/slaughterwolf)
